@@ -1,0 +1,33 @@
+{
+  "watchlist": [
+    "BONK",
+    "PEPE",
+    "DOGE",
+    "SOL"
+  ],
+  "ai_model": {
+    "name": "default-model",
+    "confidence_threshold": 0.7,
+    "max_risk_score": 60
+  },
+  "trading_strategy": {
+    "default": {
+      "investment_amount_sol": 0.1,
+      "take_profit_percentage": 50.0,
+      "stop_loss_percentage": -30.0,
+      "max_concurrent_positions": 5
+    },
+    "conservative": {
+      "investment_amount_sol": 0.05,
+      "take_profit_percentage": 20.0,
+      "stop_loss_percentage": -15.0,
+      "max_concurrent_positions": 3
+    },
+    "aggressive": {
+      "investment_amount_sol": 0.2,
+      "take_profit_percentage": 100.0,
+      "stop_loss_percentage": -50.0,
+      "max_concurrent_positions": 10
+    }
+  }
+}

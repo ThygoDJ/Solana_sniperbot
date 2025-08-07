@@ -1,0 +1,13 @@
+version: "3.9"
+
+services:
+  sniping-bot:
+    build: .
+    container_name: solana-sniping-bot
+    restart: unless-stopped
+    volumes:
+      - ./data/logs:/app/data/logs
+      - ./data/exports:/app/data/exports
+    environment:
+      - PYTHONUNBUFFERED=1  # Zorgt dat logging direct wordt weergegeven
+    tty: true
